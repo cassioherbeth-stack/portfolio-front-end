@@ -60,3 +60,14 @@
 .mock-projects span{height:10px;border:1px solid #827253;background:#24364b;border-radius:2px}
 @media(max-width:850px){.hero{grid-template-columns:minmax(0,1.2fr) minmax(240px,.8fr);gap:25px}.hero h1{font-size:clamp(2.5rem,5.8vw,3.9rem)}}
 @media(max-width:600px){.hero,.about-grid{grid-template-columns:1fr;gap:26px}.hero-visual{justify-self:start;max-width:440px}.profile-mini{gap:14px}.mini-frame{width:84px;flex-basis:84px}.profile-mini figcaption strong{font-size:1.3rem}.compact{max-width:160px}.form-mock b{font-size:11px}.form-mock small,.form-mock i{font-size:8px}.mock-nav{font-size:8px}.mock-hero small{font-size:6px}.mock-hero b{font-size:15px}}
+
+/* Dois projetos por seção, com destaque equilibrado. */
+.project-grid,.extra-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.project-art.project-preview{aspect-ratio:16/9;max-height:300px}
+.form-preview{max-width:425px;max-height:220px}
+.form-mock{padding:7% 9% 4%;gap:7px}
+.form-mock b{font-size:clamp(10px,1.1vw,15px)}
+.form-mock small,.form-mock i{font-size:clamp(7px,.75vw,10px)}
+.form-mock em{height:12px}
+.form-mock>span{font-size:8px}
+@media(max-width:600px){.project-grid,.extra-grid{grid-template-columns:1fr;gap:16px}.form-mock{gap:4px}.form-mock em{height:8px}.form-mock b{font-size:11px}.form-mock small,.form-mock i{font-size:8px}.form-mock>span{font-size:6px}}
